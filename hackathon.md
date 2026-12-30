@@ -13,7 +13,7 @@
 - **Auth:** none
 - **AI models:** none
 - **Started:** 2026-12-30T09:21:00Z
-- **Last updated:** 2026-12-30T09:36:00Z
+- **Last updated:** 2026-12-30T09:40:00Z
 
 ## Partner evidence
 
@@ -23,9 +23,10 @@
 
 ## Log
 
-### 2026-12-30T09:36:00Z
+### 2026-12-30 - ae75e4d
 
 - Built the AgentTaint evaluation service and four simulated MCP scenarios.
 - Added Convex workspaces, scheduled event streaming, single-use approvals and policy controls.
 - Connected a local MCP server and added the responsive dashboard.
 - Added Python, Convex and Mastra tests.
+- Deployed the frontend and AgentTaint service to Vercel and verified the live console.
