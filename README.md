@@ -1,5 +1,7 @@
 # Taintline
 
+The full AgentTaint kernel behind this entry is available in [AgentTaint v2](https://github.com/Marouane2005/AgentTaint/tree/v2).
+
 **Live app:** https://agenttaint-convex.vercel.app
 
 Taintline is a real-time security and approval console for AI agents. It shows where an agent's information came from, what the agent tried to do, and whether [AgentTaint](https://github.com/Marouane2005/AgentTaint) allowed, blocked or held each MCP tool call.
